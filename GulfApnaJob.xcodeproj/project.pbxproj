@@ -1,0 +1,555 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		B96FA7C72EFCCBBE006D74F0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B96FA7AC2EFCCBBD006D74F0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B96FA7B32EFCCBBD006D74F0;
+			remoteInfo = GulfApnaJob;
+		};
+		B96FA7D12EFCCBBE006D74F0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B96FA7AC2EFCCBBD006D74F0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B96FA7B32EFCCBBD006D74F0;
+			remoteInfo = GulfApnaJob;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		B96FA7B42EFCCBBD006D74F0 /* GulfApnaJob.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GulfApnaJob.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B96FA7C62EFCCBBE006D74F0 /* GulfApnaJobTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GulfApnaJobTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B96FA7D02EFCCBBE006D74F0 /* GulfApnaJobUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GulfApnaJobUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		B96FA7B62EFCCBBD006D74F0 /* GulfApnaJob */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = GulfApnaJob;
+			sourceTree = "<group>";
+		};
+		B96FA7C92EFCCBBE006D74F0 /* GulfApnaJobTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = GulfApnaJobTests;
+			sourceTree = "<group>";
+		};
+		B96FA7D32EFCCBBE006D74F0 /* GulfApnaJobUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = GulfApnaJobUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B96FA7B12EFCCBBD006D74F0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B96FA7C32EFCCBBE006D74F0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B96FA7CD2EFCCBBE006D74F0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B96FA7AB2EFCCBBD006D74F0 = {
+			isa = PBXGroup;
+			children = (
+				B96FA7B62EFCCBBD006D74F0 /* GulfApnaJob */,
+				B96FA7C92EFCCBBE006D74F0 /* GulfApnaJobTests */,
+				B96FA7D32EFCCBBE006D74F0 /* GulfApnaJobUITests */,
+				B96FA7B52EFCCBBD006D74F0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B96FA7B52EFCCBBD006D74F0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B96FA7B42EFCCBBD006D74F0 /* GulfApnaJob.app */,
+				B96FA7C62EFCCBBE006D74F0 /* GulfApnaJobTests.xctest */,
+				B96FA7D02EFCCBBE006D74F0 /* GulfApnaJobUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B96FA7B32EFCCBBD006D74F0 /* GulfApnaJob */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B96FA7DA2EFCCBBE006D74F0 /* Build configuration list for PBXNativeTarget "GulfApnaJob" */;
+			buildPhases = (
+				B96FA7B02EFCCBBD006D74F0 /* Sources */,
+				B96FA7B12EFCCBBD006D74F0 /* Frameworks */,
+				B96FA7B22EFCCBBD006D74F0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B96FA7B62EFCCBBD006D74F0 /* GulfApnaJob */,
+			);
+			name = GulfApnaJob;
+			packageProductDependencies = (
+			);
+			productName = GulfApnaJob;
+			productReference = B96FA7B42EFCCBBD006D74F0 /* GulfApnaJob.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B96FA7C52EFCCBBE006D74F0 /* GulfApnaJobTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B96FA7DD2EFCCBBE006D74F0 /* Build configuration list for PBXNativeTarget "GulfApnaJobTests" */;
+			buildPhases = (
+				B96FA7C22EFCCBBE006D74F0 /* Sources */,
+				B96FA7C32EFCCBBE006D74F0 /* Frameworks */,
+				B96FA7C42EFCCBBE006D74F0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B96FA7C82EFCCBBE006D74F0 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B96FA7C92EFCCBBE006D74F0 /* GulfApnaJobTests */,
+			);
+			name = GulfApnaJobTests;
+			packageProductDependencies = (
+			);
+			productName = GulfApnaJobTests;
+			productReference = B96FA7C62EFCCBBE006D74F0 /* GulfApnaJobTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		B96FA7CF2EFCCBBE006D74F0 /* GulfApnaJobUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B96FA7E02EFCCBBE006D74F0 /* Build configuration list for PBXNativeTarget "GulfApnaJobUITests" */;
+			buildPhases = (
+				B96FA7CC2EFCCBBE006D74F0 /* Sources */,
+				B96FA7CD2EFCCBBE006D74F0 /* Frameworks */,
+				B96FA7CE2EFCCBBE006D74F0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B96FA7D22EFCCBBE006D74F0 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B96FA7D32EFCCBBE006D74F0 /* GulfApnaJobUITests */,
+			);
+			name = GulfApnaJobUITests;
+			packageProductDependencies = (
+			);
+			productName = GulfApnaJobUITests;
+			productReference = B96FA7D02EFCCBBE006D74F0 /* GulfApnaJobUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B96FA7AC2EFCCBBD006D74F0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					B96FA7B32EFCCBBD006D74F0 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					B96FA7C52EFCCBBE006D74F0 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = B96FA7B32EFCCBBD006D74F0;
+					};
+					B96FA7CF2EFCCBBE006D74F0 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = B96FA7B32EFCCBBD006D74F0;
+					};
+				};
+			};
+			buildConfigurationList = B96FA7AF2EFCCBBD006D74F0 /* Build configuration list for PBXProject "GulfApnaJob" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B96FA7AB2EFCCBBD006D74F0;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B96FA7B52EFCCBBD006D74F0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B96FA7B32EFCCBBD006D74F0 /* GulfApnaJob */,
+				B96FA7C52EFCCBBE006D74F0 /* GulfApnaJobTests */,
+				B96FA7CF2EFCCBBE006D74F0 /* GulfApnaJobUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B96FA7B22EFCCBBD006D74F0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B96FA7C42EFCCBBE006D74F0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B96FA7CE2EFCCBBE006D74F0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B96FA7B02EFCCBBD006D74F0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B96FA7C22EFCCBBE006D74F0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B96FA7CC2EFCCBBE006D74F0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B96FA7C82EFCCBBE006D74F0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B96FA7B32EFCCBBD006D74F0 /* GulfApnaJob */;
+			targetProxy = B96FA7C72EFCCBBE006D74F0 /* PBXContainerItemProxy */;
+		};
+		B96FA7D22EFCCBBE006D74F0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B96FA7B32EFCCBBD006D74F0 /* GulfApnaJob */;
+			targetProxy = B96FA7D12EFCCBBE006D74F0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		B96FA7D82EFCCBBE006D74F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B96FA7D92EFCCBBE006D74F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B96FA7DB2EFCCBBE006D74F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = hunet.globalShineJobs.com.GulfApnaJob;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B96FA7DC2EFCCBBE006D74F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = hunet.globalShineJobs.com.GulfApnaJob;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B96FA7DE2EFCCBBE006D74F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = hunet.globalShineJobs.com.GulfApnaJobTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GulfApnaJob.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GulfApnaJob";
+			};
+			name = Debug;
+		};
+		B96FA7DF2EFCCBBE006D74F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = hunet.globalShineJobs.com.GulfApnaJobTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GulfApnaJob.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GulfApnaJob";
+			};
+			name = Release;
+		};
+		B96FA7E12EFCCBBE006D74F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = hunet.globalShineJobs.com.GulfApnaJobUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GulfApnaJob;
+			};
+			name = Debug;
+		};
+		B96FA7E22EFCCBBE006D74F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = hunet.globalShineJobs.com.GulfApnaJobUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GulfApnaJob;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B96FA7AF2EFCCBBD006D74F0 /* Build configuration list for PBXProject "GulfApnaJob" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B96FA7D82EFCCBBE006D74F0 /* Debug */,
+				B96FA7D92EFCCBBE006D74F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B96FA7DA2EFCCBBE006D74F0 /* Build configuration list for PBXNativeTarget "GulfApnaJob" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B96FA7DB2EFCCBBE006D74F0 /* Debug */,
+				B96FA7DC2EFCCBBE006D74F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B96FA7DD2EFCCBBE006D74F0 /* Build configuration list for PBXNativeTarget "GulfApnaJobTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B96FA7DE2EFCCBBE006D74F0 /* Debug */,
+				B96FA7DF2EFCCBBE006D74F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B96FA7E02EFCCBBE006D74F0 /* Build configuration list for PBXNativeTarget "GulfApnaJobUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B96FA7E12EFCCBBE006D74F0 /* Debug */,
+				B96FA7E22EFCCBBE006D74F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B96FA7AC2EFCCBBD006D74F0 /* Project object */;
+}
